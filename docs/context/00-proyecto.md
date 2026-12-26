@@ -24,7 +24,7 @@ formularios de Netlify y un estimador de sesión.
 
 Mantener y completar una experiencia editorial, cálida y publicable en Netlify:
 
-- 21 rutas públicas construibles en Astro.
+- 20 rutas públicas construibles en Astro.
 - Contenido exacto de los documentos fuente, sin inventar hechos.
 - Diseño oscuro, terroso y dorado, inspirado en fotografía impresa y anclado en
   la homepage aprobada de staging.
@@ -67,8 +67,12 @@ Mantener y completar una experiencia editorial, cálida y publicable en Netlify:
 - La homepage desplegada en `itsakeeperphotography.netlify.app` es la autoridad
   visual y de comportamiento; `DESIGN.md` es el reglamento subyacente.
 - El copy suministrado se conserva; placeholders se registran y no se sustituyen.
-- Máximo cuatro enlaces internos dentro de `<main>` por ruta. Header y footer no
-  cuentan. La CTA final a Contact consume uno de los cuatro.
+- Máximo cuatro enlaces internos dentro de `<main>` por ruta como regla general.
+  Header y footer no cuentan; la CTA final a Contact consume uno de los cuatro.
+  Una excepción solo existe si el usuario aprueba un directorio navegable y un
+  ADR limita sus rutas y alcance; Richland tiene esa excepción en ADR-033 y
+  Kennewick en ADR-035. Pasco usa ocho anchors exactos según ADR-039: dos de
+  contexto, cinco de servicio y Contact final.
 - Staging completo debe emitir `noindex,nofollow,noarchive`.
 - En release, solo las rutas `ready` pueden indexarse; `/thank-you/` nunca.
 - Paleta oficial: Deep Umber `#281E10`, Walnut `#493621`, Warm Earth `#604A31`,
@@ -82,10 +86,9 @@ Mantener y completar una experiencia editorial, cálida y publicable en Netlify:
 
 ## Rutas públicas verificadas
 
-### Homepage y portfolio
+### Homepage
 
 - `/`
-- `/portfolio/`
 
 ### Servicios
 
@@ -123,10 +126,9 @@ Mantener y completar una experiencia editorial, cálida y publicable en Netlify:
 
 ## Enlaces y fuentes
 
-- Repositorio: `https://github.com/williammelo533/itsakeeper-astro.git`
+- Repositorio oficial: `https://github.com/itsakeeperphoto/itsakeeperphotography.git`
 - Staging/fundación aprobada: `https://itsakeeperphotography.netlify.app/`
-- Dominio final: `https://www.itsakeeperphotography.com/` (activo en Netlify,
-  comprobado 2026-12-23)
+- Dominio final previsto: `https://www.itsakeeperphotography.com/`
 - Sistema de diseño: `DESIGN.md`
 - Estructura de publicación: `STRUCTURE.md`
 - Copy fuente: `paginas/*.md` y documentos externos registrados en backlog.
